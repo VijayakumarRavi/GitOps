@@ -44,7 +44,7 @@ jobs:
           token: ${{ secrets.RENOVATE_TOKEN }}
 
       - name: Renovate
-        uses: https://github.com/renovatebot/github-action@eb932558ad942cccfd8211cf535f17ff183a9f74 # v46.1.9
+        uses: https://github.com/renovatebot/github-action@6ade2f452bcca36cb9f578a9ca21cb1f16894fa5 # v48.0.1
         env:
           LOG_LEVEL: ${{ inputs.logLevel || 'debug' }}
           RENOVATE_AUTODISCOVER: true
